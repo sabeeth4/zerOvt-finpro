@@ -34,30 +34,3 @@ accordians.forEach(accordian => {
     }
   })
 })
-
-// scroll
-gsap.registerPlugin(ScrollTrigger) 
-const lenis = new Lenis({
-  autoRaf: true,
-});
-lenis.on("scroll", ScrollTrigger.update);
-// gsap(nervousbgt)
-gsap.from("#yellow, #pink",{
-  duration:1, x:30, y:100, opacity:0
-});
-gsap.from("#blue",{
-  duration:1, x:-70, y:-50, opacity:0
-});
-gsap.from("#green",{
-  duration:1, x:60, y:100, opacity:0
-});
-gsap.from("#red",{
-  duration:1, x:70, y:-40, opacity:0
-});
-gsap.from("#hero-title", {
-  duration:1, scale:0.7, opacity:0
-});
-
-// about
-
-

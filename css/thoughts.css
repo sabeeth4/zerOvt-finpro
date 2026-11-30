@@ -18,8 +18,8 @@ body {
 .stage {
   position: relative;
   flex: none;
-  width: 48.875rem;
-  height: 31.75rem;
+  width: 49rem;
+  height: 32rem;
 }
 
 .title {
@@ -116,42 +116,42 @@ body {
 
 .char-Blue-thoughts {
   --tilt: -17deg;
-  left: 5.3125rem;
+  left: 5.3rem;
   top: 18rem;
-  width: 5.875rem;
-  height: 3.375rem;
+  width: 5.9rem;
+  height: 3.3rem;
 }
 
 .char-Red-thoughts {
   --tilt: 0deg;
-  left: 14.9375rem;
-  top: 17.8438rem;
-  width: 5.875rem;
-  height: 5.9375rem;
+  left: 14rem;
+  top: 17.8rem;
+  width: 5.8rem;
+  height: 5.8rem;
 }
 
 .char-Green-thoughts {
   --tilt: 0deg;
-  left: 10.4688rem;
-  top: 21.4062rem;
-  width: 4.0625rem;
-  height: 4.0625rem;
+  left: 10.4rem;
+  top: 21.4rem;
+  width: 4rem;
+  height: 4rem;
 }
 
 .char-yellow-thoughts {
   --tilt: 0deg;
   left: 5.5rem;
-  top: 25.0625rem;
-  width: 6.125rem;
-  height: 6.125rem;
+  top: 25rem;
+  width: 6rem;
+  height: 6rem;
 }
 
 .char-Pink-thoughts {
   --tilt: 8deg;
-  left: 15.875rem;
-  top: 25.2812rem;
-  width: 5.25rem;
-  height: 3.3125rem;
+  left: 15.8rem;
+  top: 25rem;
+  width: 5rem;
+  height: 3.3rem;
 }
 
 .clouds {
@@ -248,14 +248,14 @@ body {
 .popup-title {
   font-size: 1.05rem;
   font-weight: 500;
-  color: #2B2B34;
+  color: var(--text-color);
 }
 
 .popup-text {
   margin-top: .5rem;
   font-size: .72rem;
   line-height: 1.1rem;
-  color: #2B2B34;
+  color: var(--text-color);
 }
 
 .popup-btn {
@@ -273,7 +273,7 @@ body {
 }
 
 .popup-btn:hover {
-  background: #1b1c22;
+  background: var(--text-color);
 }
 
 @keyframes popup-fade {
@@ -298,12 +298,6 @@ body {
 
 /* start responsiveyy */
 
-@media (max-width: 1400px) {
-  .stage {
-    margin-top: 2rem;
-  }
-}
-
 @media (max-width: 1024px) {
   body {
     height: auto;
@@ -313,9 +307,9 @@ body {
 
   .stage {
     width: 100%;
-    height: auto;
-    margin-top: 3rem;
-    padding: 0 max(1.5rem, calc((100vw - 30rem) / 2)) 8rem;
+    max-width: 30rem;
+    margin: 3rem auto 0;   
+    padding: 0 1.5rem 8rem;
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
