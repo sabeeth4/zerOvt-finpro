@@ -435,10 +435,15 @@ img {
     color: var(--bg-color);
 }
 
-#icon {
+#arrow {
     margin-right: 16px;
     transition: transform 0.2s;
     color: var(--bg-color);
+    transition: transform 0.3s ease;
+}
+
+#arrow.active {
+  transform: rotate(180deg);
 }
 
 .answer {

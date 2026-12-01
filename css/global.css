@@ -143,12 +143,10 @@ html.fit {
   padding: 6px;
 }
 
-.nav-toggle span {
+.nav-toggle i {
   display: block;
-  width: 22px;
-  height: 2.5px;
-  background-color: var(--text-color);
-  border-radius: 999px;
+  width: 50px;
+  height: 5px;
 }
 
 .nav-mobile-cta {

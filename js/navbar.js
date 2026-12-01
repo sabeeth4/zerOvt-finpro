@@ -17,7 +17,7 @@ const pages = [
 const current = location.pathname.split("/").pop() || "index.html";
 const hash = location.hash;
 
-const links = pages
+const links = pages //pages artinya: home, about, feature, faq
   .map((p) => {
     let isActive = false;
 
@@ -46,9 +46,7 @@ navbarEl.innerHTML = `
     <div class="nav-actions">
       ${buttons[variant] || ""}
       <button type="button" class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
-        <span></span>
-        <span></span>
-        <span></span>
+        <i class="ri-menu-line"></i>
       </button>
     </div>
   </nav>
