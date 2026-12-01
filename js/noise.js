@@ -36,7 +36,6 @@ cards.forEach(function (card) {
       audio.play()
         .then(function () { setPlaying(card, true); })
         .catch(function () {
-
           console.warn('Audio tidak bisa diputar. Cek nama file di src:', audio.getAttribute('src'));
           setPlaying(card, false);
         });

@@ -14,8 +14,14 @@ const plane = document.getElementById('plane');
 const popup = document.getElementById('emptyPopup');
 const popupClose = document.getElementById('popupClose');
 
-function openPopup() { popup.classList.add('show'); popupClose.focus(); }
-function closePopup() { popup.classList.remove('show'); input.focus(); }
+function openPopup() { 
+    popup.classList.add('show'); 
+    popupClose.focus(); 
+}
+function closePopup() { 
+    popup.classList.remove('show'); 
+    input.focus(); 
+}
 
 finishBtn.addEventListener('click', function () {
     if (plane.classList.contains('fly')) return;
