@@ -23,7 +23,6 @@ const moodPopups = {
   },
 };
 
-const detik = 8;
 
 cards.forEach((card) => {
   card.addEventListener("click", () => {
@@ -50,8 +49,7 @@ cards.forEach((card) => {
         <img class="pop-mascot" src="${data.char}" alt="">
       `,
       showConfirmButton: false,
-      allowOutsideClick: false,
-      timer: detik * 1000,
+      allowOutsideClick: true,
       customClass: { popup: "zero-popup", htmlContainer: "zero-html" },
       didOpen: (popup) => {
         popup.addEventListener("click", (e) => {
@@ -61,11 +59,6 @@ cards.forEach((card) => {
           }
         });
       },
-    }).then((result) => {
-      // klo ga milih auto direct ke pace
-      if (result.dismiss === Swal.DismissReason.timer) {
-        window.location.href = "pace.html";
-      }
     });
   });
 });
